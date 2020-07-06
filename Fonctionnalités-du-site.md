@@ -57,14 +57,14 @@ Ces tâches sont immédiatement supprimées.
 
 # Visualisation de toutes les tâches / tâches à faire / tâches complétées
 
-Par défaut, toutes les tâches sont affichées, celles qui sont complétées et celles qui restent à faire.
+Par défaut, toutes les tâches sont affichées, celles qui sont complétées et celles qui restent à faire. En bas, "All" est encadré.
 
 ![viewAll](https://user-images.githubusercontent.com/45423105/86635622-99f20080-bfd3-11ea-9a30-c28455aeca4f.png)
 
-Pour afficher uniquement les tâches qui restent à faire, appuyez sur "Active" en bas.
+Pour afficher uniquement les tâches qui restent à faire, appuyez sur "Active" en bas. "Active" est encadré.
 
 ![viewActive](https://user-images.githubusercontent.com/45423105/86635669-ab3b0d00-bfd3-11ea-88d1-3698b0afbe7e.png)
 
-Pour afficher uniquement les tâches complétées, appuyez sur "Completed" en bas.
+Pour afficher uniquement les tâches complétées, appuyez sur "Completed" en bas. "Completed" est encadré.
 
 ![viewCompleted](https://user-images.githubusercontent.com/45423105/86635851-e9d0c780-bfd3-11ea-8382-bef6cc7b4f4d.png)
