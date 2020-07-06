@@ -4,6 +4,8 @@ Cette application a été développée en html/css/javascript.
 
 Elle a une structure MVC : Model-Vue-Controller.
 
+Les données sont enregistrées via localStorage, par une mise en cache.
+
 # Installation 
 
 - Télécharger le projet
