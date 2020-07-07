@@ -79,7 +79,7 @@ Le fichier `view.js` permet l'affichage de l'application, en récupérant les do
 * `View.prototype._editItemDone` : Affiche un item après modification
 * `View.prototype.render` : Permet de retourner
   * `showEntries` : Affiche les items
-  *`removeItem` : Supprime un item
+  * `removeItem` : Supprime un item
   * `updateElementCount` : Met à jour le nombre d'item
   * `clearCompletedButton` : Met à jour le bouton "Clear completed"
   * `contentBlockVisibility` : Affiche / masque le "footer" de la todolist
@@ -96,3 +96,20 @@ Le fichier `view.js` permet l'affichage de l'application, en récupérant les do
 
 ## controller.js
 Le fichier `controller.js` fait le lien entre le modèle et la vue.
+
+* `Controller` : Crée un contrôleur
+* `Controller.prototype.setView` : Initialise une vue
+* `Controller.prototype.showAll` : Affiche toutes les tâches
+* `Controller.prototype.showActive` : Affiche toutes les tâches actives ("à faire")
+* `Controller.prototype.showCompleted` : Affiche toutes les tâches complétées
+* `Controller.prototype.addItem` : Ajoute une tâche
+* `Controller.prototype.editItem` : Modifie une tâche
+* `Controller.prototype.editItemSave` : Enregistre la modification d'une tâche
+* `Controller.prototype.editItemCancel` : Annule la modification d'une tâche
+* `Controller.prototype.removeItem` : Supprime une tâche
+* `Controller.prototype.removeCompletedItems` : Supprime toutes les tâches complétées
+* `Controller.prototype.toggleComplete` : Coche ou décoche une tâche
+* `Controller.prototype.toggleAll` : Coche ou décoche toutes les tâches
+* `Controller.prototype._updateCount` : Met à jour le nombre de tâches
+* `Controller.prototype._filter` : Filtre les tâches selon leur état
+* `Controller.prototype._updateFilterState` : Met à jour l'état coché
