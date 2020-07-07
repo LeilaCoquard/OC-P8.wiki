@@ -35,8 +35,24 @@ La mise à jour de la vue s'effectue ici au chargement de la page et à chaque c
 * `Todo` : génère la todo-list et tous ses composants.
 * `setView`: gère le chargement de la vue
 
+## helpers.js
+Le fichier `helpers.js` regroupe des fonctions génériques, telles que celles contenu dans jQuery par exemple, mais plus spécifique à l'application et donc moins lourd.
 
+## store.js
+Le fichier `store.js` permet de créer la base de données, stockée dans le LocalStorage du navigateur. Ces méthodes sont appelées dans le fichier `model.js`.
 
+* Store : Crée une base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
+* Store.prototype.find : Retourne les items de la base de données à partir d'une requête.
+* Store.prototype.findAll : Retourne tous les items de la base.
+* Store.prototype.save : Enregistre un nouvel item, ou met à jour un item déjà existant.
+* Store.prototype.remove : Supprime un item de la base.
+* Store.prototype.drop : Efface toute la base.
 
-Elle crée une instance du model qui permettra d'interagir avec les données (créer, lire, mettre à jour, efface). Le template html de base d'un todo est définit ici, et la view par défaut est attachée à ce template. (dans ce projet, la view ne contient pas de HTML, tout est dans le template.js) Le controller fait alors le lien entre le model et la view.
-setView : gère le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
+## template.js
+
+## model.js
+
+## view.js
+
+## controller.js
+Le fichier `controller.js` fait le lien entre le modèle et la vue.
