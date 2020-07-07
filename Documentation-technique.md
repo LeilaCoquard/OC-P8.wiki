@@ -32,25 +32,34 @@ Le dossier `test` contient les tests unitaires qui utilise Jasmine.
 Dans le fichier `app.js`, l'application s'initialise: stockage, modèle, template, vue, contrôleur. 
 La mise à jour de la vue s'effectue ici au chargement de la page et à chaque changement d'url.
 
-* `Todo` : génère la todo-list et tous ses composants.
+* `Todo` : génère la todo-list et tous ses composants
 * `setView`: gère le chargement de la vue
 
 ## helpers.js
 Le fichier `helpers.js` regroupe des fonctions génériques, telles que celles contenu dans jQuery par exemple, mais plus spécifique à l'application et donc moins lourd.
 
 ## store.js
-Le fichier `store.js` permet de créer la base de données, stockée dans le LocalStorage du navigateur. Ces méthodes sont appelées dans le fichier `model.js`.
+Le fichier `store.js` permet de créer la base de données, stockée dans le LocalStorage du navigateur. 
 
-* Store : Crée une base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
-* Store.prototype.find : Retourne les items de la base de données à partir d'une requête.
-* Store.prototype.findAll : Retourne tous les items de la base.
-* Store.prototype.save : Enregistre un nouvel item, ou met à jour un item déjà existant.
-* Store.prototype.remove : Supprime un item de la base.
-* Store.prototype.drop : Efface toute la base.
-
-## template.js
+* `Store` : Crée une base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà
+* `Store.prototype.find` : Retourne les items de la base de données à partir d'une requête
+* `Store.prototype.findAll` : Retourne tous les items de la base
+* `Store.prototype.save` : Enregistre un nouvel item, ou met à jour un item déjà existant
+* `Store.prototype.remove` : Supprime un item de la base
+* `Store.prototype.drop` : Efface toute la base
 
 ## model.js
+Le fichier model.js` initialise le modèle, qui récupère et gère les informations de la base `store.js` et le renvoie au contrôleur `controller.js`.
+
+* `Model` : Créé une nouvelle instance de model
+* `Model.prototype.create` : Créé un nouveau modèle
+* `Model.prototype.read` : Trouve un ou plusieurs modèles à partir d'une requête.
+* `Model.prototype.update` : Met à jour un modèle à partir de nouvelles données envoyées
+* `Model.prototype.remove` : Supprime un modèle
+* `Model.prototype.removeAll` : Supprime tous les modèles
+* `Model.prototype.getCount` : Compte le nombre de todo
+
+## template.js
 
 ## view.js
 
