@@ -78,22 +78,21 @@ Le fichier `view.js` permet l'affichage de l'application, en récupérant les do
 * `View.prototype._editItem` : Affiche l'édition de l'intitulé d'un item
 * `View.prototype._editItemDone` : Affiche un item après modification
 * `View.prototype.render` : Permet de retourner
-* * `showEntries` : Affiche les items
-removeItem : retire un todo.
-updateElementCount : met à jour le nombre de todos.
-clearCompletedButton : mets à jour le bouton Clear completed.
-contentBlockVisibility : affiche ou masque le "footer" de la todo-list.
-toggleAll : Check tous les éléments.
-setFilter : Gère l'affichage des filtres.
-clearNewTodo : Vide le champ texte principal de la todo-list.
-elementComplete : Gère l'affichage d'un todo complété.
-editItem : Gère l'affichage d'un todo en cours de modification.
-editItemDone : Gère l'affichage d'un todo dont la modification vient d'être terminée.
-* `View.prototype._itemId : Récupère l'ID d'un todo.
-* `View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
-* `View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
-* `View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
-
+> `showEntries` : Affiche les items
+> `removeItem` : Supprime un item
+> `updateElementCount` : Met à jour le nombre d'item
+> `clearCompletedButton` : Met à jour le bouton "Clear completed"
+> `contentBlockVisibility` : Affiche / masque le "footer" de la todolist
+> `toggleAll` : Vérifie tous les items
+> `setFilter` : Gère l'affichage des filtres
+> `clearNewTodo` : Vide le champ texte principal de la todo-list
+> `elementComplete` : Gère l'affichage d'une tâche complétée
+> `editItem` : Gère l'affichage d'une tâche en cours de modification
+> `editItemDone` : Gère l'affichage d'une tâche qui vient d'être modifiée
+* `View.prototype._itemId` : Récupère l'ID d'une tâche
+* `View.prototype._bindItemEditDone` : Ecoute l'évènement effectué d'édition d'une tâche
+* `View.prototype._bindItemEditCancel` : Ecoute l'évènement annulé d'édition d'une tâche
+* `View.prototype.bind` : Ecoute un évènement, qui effectue un rendu
 
 ## controller.js
 Le fichier `controller.js` fait le lien entre le modèle et la vue.
