@@ -60,8 +60,40 @@ Le fichier model.js` initialise le modèle, qui récupère et gère les informat
 * `Model.prototype.getCount` : Compte le nombre de todo
 
 ## template.js
+Le fichier `template.js` permet de définir des templates / structures HTML à afficher.
+
+* `Template` : Défini un template par défaut
+* `Template.prototype.show` : Crée un template à partir du template par défaut et en y injectant des données
+* `Template.prototype.itemCounter` : Affiche un compteur du nombre de tâches restant à effectuer
+* `Template.prototype.clearCompletedButton` : Gère l'affichage du bouton "Clear completed"
 
 ## view.js
+Le fichier `view.js` permet l'affichage de l'application, en récupérant les données envoyées par le contrôleur et en les affichant en utilisant les templates.
+
+View : Définit le template à utiliser et prépare les éléments à cibler via les class CSS.
+View.prototype._removeItem : Supprimer un todo.
+View.prototype._clearCompletedButton : Affiche ou cache le bouton "Clear completed".
+View.prototype._setFilter : "Active" visuellement le bouton de filtre sélectionné.
+View.prototype._elementComplete : Raye ou déraye un todo.
+View.prototype._editItem : Gère l'affichage lors de l'édition du titre d'un todo existante.
+View.prototype._editItemDone : Remet un affichage normal au todo qui vient d'être modifié.
+View.prototype.render : Va, selon les paramètres utilisés, lancé une des fonctions suivantes.
+showEntries : affiche les todos.
+removeItem : retire un todo.
+updateElementCount : met à jour le nombre de todos.
+clearCompletedButton : mets à jour le bouton Clear completed.
+contentBlockVisibility : affiche ou masque le "footer" de la todo-list.
+toggleAll : Check tous les éléments.
+setFilter : Gère l'affichage des filtres.
+clearNewTodo : Vide le champ texte principal de la todo-list.
+elementComplete : Gère l'affichage d'un todo complété.
+editItem : Gère l'affichage d'un todo en cours de modification.
+editItemDone : Gère l'affichage d'un todo dont la modification vient d'être terminée.
+View.prototype._itemId : Récupère l'ID d'un todo.
+View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
+View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
+View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
+
 
 ## controller.js
 Le fichier `controller.js` fait le lien entre le modèle et la vue.
