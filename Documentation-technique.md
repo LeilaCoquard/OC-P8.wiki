@@ -78,17 +78,17 @@ Le fichier `view.js` permet l'affichage de l'application, en récupérant les do
 * `View.prototype._editItem` : Affiche l'édition de l'intitulé d'un item
 * `View.prototype._editItemDone` : Affiche un item après modification
 * `View.prototype.render` : Permet de retourner
- * `showEntries` : Affiche les items
-> `removeItem` : Supprime un item
-> `updateElementCount` : Met à jour le nombre d'item
-> `clearCompletedButton` : Met à jour le bouton "Clear completed"
-> `contentBlockVisibility` : Affiche / masque le "footer" de la todolist
-> `toggleAll` : Vérifie tous les items
-> `setFilter` : Gère l'affichage des filtres
-> `clearNewTodo` : Vide le champ texte principal de la todo-list
-> `elementComplete` : Gère l'affichage d'une tâche complétée
-> `editItem` : Gère l'affichage d'une tâche en cours de modification
-> `editItemDone` : Gère l'affichage d'une tâche qui vient d'être modifiée
+** `showEntries` : Affiche les items
+** `removeItem` : Supprime un item
+** `updateElementCount` : Met à jour le nombre d'item
+** `clearCompletedButton` : Met à jour le bouton "Clear completed"
+** `contentBlockVisibility` : Affiche / masque le "footer" de la todolist
+** `toggleAll` : Vérifie tous les items
+** `setFilter` : Gère l'affichage des filtres
+** `clearNewTodo` : Vide le champ texte principal de la todo-list
+** `elementComplete` : Gère l'affichage d'une tâche complétée
+** `editItem` : Gère l'affichage d'une tâche en cours de modification
+** `editItemDone` : Gère l'affichage d'une tâche qui vient d'être modifiée
 * `View.prototype._itemId` : Récupère l'ID d'une tâche
 * `View.prototype._bindItemEditDone` : Ecoute l'évènement effectué d'édition d'une tâche
 * `View.prototype._bindItemEditCancel` : Ecoute l'évènement annulé d'édition d'une tâche
