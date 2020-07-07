@@ -78,7 +78,7 @@ Le fichier `view.js` permet l'affichage de l'application, en récupérant les do
 * `View.prototype._editItem` : Affiche l'édition de l'intitulé d'un item
 * `View.prototype._editItemDone` : Affiche un item après modification
 * `View.prototype.render` : Permet de retourner
-> `showEntries` : Affiche les items
+ * `showEntries` : Affiche les items
 > `removeItem` : Supprime un item
 > `updateElementCount` : Met à jour le nombre d'item
 > `clearCompletedButton` : Met à jour le bouton "Clear completed"
