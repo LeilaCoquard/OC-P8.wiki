@@ -49,7 +49,7 @@ Le fichier `store.js` permet de créer la base de données, stockée dans le Loc
 * `Store.prototype.drop` : Efface toute la base
 
 ## model.js
-Le fichier model.js` initialise le modèle, qui récupère et gère les informations de la base `store.js` et le renvoie au contrôleur `controller.js`.
+Le fichier `model.js` initialise le modèle, qui récupère et gère les informations de la base `store.js` et le renvoie au contrôleur `controller.js`.
 
 * `Model` : Créé une nouvelle instance de model
 * `Model.prototype.create` : Créé un nouveau modèle
@@ -62,7 +62,7 @@ Le fichier model.js` initialise le modèle, qui récupère et gère les informat
 ## template.js
 Le fichier `template.js` permet de définir des templates / structures HTML à afficher.
 
-* `Template` : Défini un template par défaut
+* `Template` : Définit un template par défaut
 * `Template.prototype.show` : Crée un template à partir du template par défaut et en y injectant des données
 * `Template.prototype.itemCounter` : Affiche un compteur du nombre de tâches restant à effectuer
 * `Template.prototype.clearCompletedButton` : Gère l'affichage du bouton "Clear completed"
@@ -70,15 +70,15 @@ Le fichier `template.js` permet de définir des templates / structures HTML à a
 ## view.js
 Le fichier `view.js` permet l'affichage de l'application, en récupérant les données envoyées par le contrôleur et en les affichant en utilisant les templates.
 
-View : Définit le template à utiliser et prépare les éléments à cibler via les class CSS.
-View.prototype._removeItem : Supprimer un todo.
-View.prototype._clearCompletedButton : Affiche ou cache le bouton "Clear completed".
-View.prototype._setFilter : "Active" visuellement le bouton de filtre sélectionné.
-View.prototype._elementComplete : Raye ou déraye un todo.
-View.prototype._editItem : Gère l'affichage lors de l'édition du titre d'un todo existante.
-View.prototype._editItemDone : Remet un affichage normal au todo qui vient d'être modifié.
-View.prototype.render : Va, selon les paramètres utilisés, lancé une des fonctions suivantes.
-showEntries : affiche les todos.
+* `View` : Définit une vue à partir du template et en utilisant le CSS
+* `View.prototype._removeItem` : Supprime un item de la todo
+* `View.prototype._clearCompletedButton` : Affiche ou cache le bouton "Clear completed"
+* `View.prototype._setFilter` : Indique le bouton de filtre sélectionné
+* `View.prototype._elementComplete` : Barre un item (ou l'inverse)
+* `View.prototype._editItem` : Affiche l'édition de l'intitulé d'un item
+* `View.prototype._editItemDone` : Affiche un item après modification
+* `View.prototype.render` : Permet de retourner
+* * `showEntries` : Affiche les items
 removeItem : retire un todo.
 updateElementCount : met à jour le nombre de todos.
 clearCompletedButton : mets à jour le bouton Clear completed.
@@ -89,10 +89,10 @@ clearNewTodo : Vide le champ texte principal de la todo-list.
 elementComplete : Gère l'affichage d'un todo complété.
 editItem : Gère l'affichage d'un todo en cours de modification.
 editItemDone : Gère l'affichage d'un todo dont la modification vient d'être terminée.
-View.prototype._itemId : Récupère l'ID d'un todo.
-View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
-View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
-View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
+* `View.prototype._itemId : Récupère l'ID d'un todo.
+* `View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
+* `View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
+* `View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
 
 
 ## controller.js
