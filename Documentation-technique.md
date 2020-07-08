@@ -28,6 +28,9 @@ Le dossier `test` contient les tests unitaires qui utilise Jasmine.
 
 # Détails des fichiers
 
+## index.html
+Le fichier `index.html` est le point d'entrée de l'application. Les balises de départ sont présentes dans ce fichier. Il fait appel aux fichiers de style css ainsi qu'un fichier javascript permettant l'animation de l'application et l'interaction utilisateur.
+
 ## app.js
 Dans le fichier `app.js`, l'application s'initialise: stockage, modèle, template, vue, contrôleur. 
 La mise à jour de la vue s'effectue ici au chargement de la page et à chaque changement d'url.
@@ -113,3 +116,10 @@ Le fichier `controller.js` fait le lien entre le modèle et la vue.
 * `Controller.prototype._updateCount` : Met à jour le nombre de tâches
 * `Controller.prototype._filter` : Filtre les tâches selon leur état
 * `Controller.prototype._updateFilterState` : Met à jour l'état coché
+
+## ControllerSpec.js & SpecRunner.html
+Le fichier `ControllerSpec.js` qui se trouve dans le dossier `test` recense tous les tests unitaires.
+
+Pour vérifier la validité des tests, lancez le fichier `SpecRunner.html`.
+
+![test_jasmine](https://user-images.githubusercontent.com/45423105/86917789-fcf3ac80-c125-11ea-9bde-5ad6a7f7dfe6.png)
