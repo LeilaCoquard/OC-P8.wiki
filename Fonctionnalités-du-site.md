@@ -2,7 +2,7 @@
 
 Cette application permet de gérer une liste de tâches. On peut y créer des tâches, les éditer, les supprimer, les marquer comme "effectuée", les réactiver et les filtrer par statut (effectuée ou non).
 
-Nous allons voir maintenant toutes les fonctionnalités de cette application en détail
+Nous allons voir maintenant toutes les fonctionnalités de cette application en détail.
 
 ![Accueil](https://user-images.githubusercontent.com/45423105/86632468-b9872a00-bfcf-11ea-94b7-3c39ecc0906c.png)
 
@@ -37,7 +37,7 @@ Appuyez sur le cercle à gauche de l'intitulé de votre tâche.
 ![completed2](https://user-images.githubusercontent.com/45423105/86634327-02d87900-bfd2-11ea-88a4-1eabf954a93e.png)
 
 Un marqueur vert coche votre tâche et celle-ci est rayée.
-Votre tâche passe de l'état "Active" à "Completed".
+Votre tâche passe du statut "Active" à "Completed".
 
 # Suppression d’une tâche
 
@@ -57,7 +57,7 @@ Ces tâches sont immédiatement supprimées.
 
 # Visualisation de toutes les tâches / tâches à faire / tâches complétées
 
-Par défaut, toutes les tâches sont affichées, celles qui sont complétées et celles qui restent à faire. En bas, "All" est encadré.
+Par défaut, toutes les tâches sont affichées. En bas, "All" est encadré.
 
 ![viewAll](https://user-images.githubusercontent.com/45423105/86635622-99f20080-bfd3-11ea-9a30-c28455aeca4f.png)
 
