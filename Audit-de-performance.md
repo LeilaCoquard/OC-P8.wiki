@@ -85,9 +85,9 @@ Voici les résultats de l'audit avant modifications :
 ![audit-before](https://user-images.githubusercontent.com/45423105/87049924-d608a980-c1fd-11ea-9f9b-c5589259f0cc.png)
 
 Les modifications apportées suite à cet audit sont :
-- Ajout " aria-label="new-todo" " dans l'input "new-todo" du html
-- Ajout <meta name="viewport" content="width=device-width, initial-scale=1.0">
-- Ajout <meta name="Description" content="It is a todolist app that help to manage our tasks">
+- Ajout `aria-label="new-todo"` dans l'input `new-todo` du html
+- Ajout `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+- Ajout `<meta name="Description" content="It is a todolist app that help to manage our tasks">`
 
 Les résultats après modifications sont nettement améliorés :
 
