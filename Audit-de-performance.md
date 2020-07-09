@@ -102,5 +102,3 @@ Notre site a beaucoup moins de fonctionnalités que le site todolistme. En vue d
 - Réfléchir sur l'utilité des libraries / framework utilisé. Ils peuvent alourdir le code pour une application très simple, mais peuvent être très utiles pour des applications plus complexes.
 - Garder un site responsive et mobile-first, surtout pour ce type d'application, pouvant être très utile au quotidien sur mobile.
 - Utiliser un transpileur comme Babel pour écrire le javascript en ES6/7 et pouvoir utiliser des nouvelles fonctionnalités.
-
-# Conclusion
