@@ -16,7 +16,7 @@ Puis, appuyez sur la touche Entrée.
 
 ![create2](https://user-images.githubusercontent.com/45423105/86633145-99a43600-bfd0-11ea-8382-44283962ea11.png)
 
-Bravo une nouvelle tâche a été ajoutée à votre todolist !
+Bravo une nouvelle tâche a été ajoutée à votre todolist ! En bas à gauche, vous pouvez voir apparaitre "1 item left", c'est le nombre de tâche que vous avez à faire dans votre todolist.
 
 # Edition d’une tâche 
 
