@@ -98,7 +98,7 @@ Il nous reste quelques améliorations à faire comme minifier les fichiers css e
 ## Comparaison des 2 sites
 
 Notre site a beaucoup moins de fonctionnalités que le site todolistme. En vue d'un éventuel développement de notre application, nous pouvons noter les points d'attention suivants :
-- L'application todolistme étant assez lente au chargement, il est important pour notre application de garder un temps de chargement le plus optimisé possible, notamment en éviter des fichiers trop lourd et inutile.
-- Réfléchir sur l'utilité des libraries / framework utilisé. Ils peuvent alourdir le code pour une application très simple, mais peuvent être très utiles pour des applications plus complexes.
+- L'application todolistme étant assez lente au chargement, il est important pour notre application de garder un temps de chargement le plus optimisé possible, notamment en éviter des fichiers trop lourds et inutiles.
+- Réfléchir sur l'utilité des libraries / framework utilisés. Ils peuvent alourdir le code pour une application très simple, mais peuvent être très utiles pour des applications plus complexes.
 - Garder un site responsive et mobile-first, surtout pour ce type d'application, pouvant être très utile au quotidien sur mobile.
 - Utiliser un transpileur comme Babel pour écrire le javascript en ES6/7 et pouvoir utiliser des nouvelles fonctionnalités.
