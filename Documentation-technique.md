@@ -36,7 +36,7 @@ La mise à jour de la vue s'effectue ici au chargement de la page et à chaque c
 * `setView`: gère le chargement de la vue
 
 ## helpers.js
-Le fichier `helpers.js` regroupe des fonctions génériques, spécifique à l'application et donc moins lourd qu'une library telle que jQuery.
+Le fichier `helpers.js` regroupe des fonctions génériques, spécifiques à l'application et donc moins lourd qu'une library telle que jQuery.
 
 * `qs` : (=querySelector) Récupère le premier élément parmi les descendants de l'élément sur lequel on l'invoque, ou du DOM, qui correspond au groupe de sélecteurs spécifiés
 * `qsa` : (=querySelectorAll) Récupère tous les éléments parmi les descendants de l'élément sur lequel on l'invoque, ou du DOM, qui correspondent au groupe de sélecteurs spécifiés
