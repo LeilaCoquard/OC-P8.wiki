@@ -22,7 +22,7 @@ Le fichier `index.html` est le point d'entrée de notre application. Il contient
 
 Le dossier `js` contient les fichiers javascript qui permettent de rendre l'application dynamique.
 
-Le dossier `node_modules` contient les fichiers des librairies utilisées (ici les fichiers de style css) ainsi que le framework de test unitaire Jasmine.
+Le dossier `node_modules` contient les fichiers des librairies utilisées (ici les fichiers pour implémenter une application todolist de base) ainsi que le framework de test unitaire Jasmine.
 
 Le dossier `test` contient les tests unitaires qui utilise Jasmine.
 
