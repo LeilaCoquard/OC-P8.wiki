@@ -91,7 +91,7 @@ A la suite de cet audit, j'ai effectué des modifications telles que :
 
 Les résultats après modifications sont nettement améliorés :
 
-![audit-after](https://user-images.githubusercontent.com/45423105/87049931-d9039a00-c1fd-11ea-953e-0bb76fdb19b5.png)
+![audit-after](https://user-images.githubusercontent.com/45423105/87642685-2033e280-c74a-11ea-86c3-9eb5fcb0da96.png)
 
 Il nous reste quelques améliorations à faire comme minifier les fichiers css et javascript.
 
