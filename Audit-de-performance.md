@@ -78,7 +78,7 @@ Cette application est lente et demanderait à être optimisée sur plusieurs poi
 # Comparaison avec notre site
 
 ## Audit avant et après améliorations
-Cet outil d'analyse m'a permis d'améliorer les performances du site sur plusieurs point.
+Cet outil d'analyse m'a permis d'améliorer les performances du site sur plusieurs points.
 
 Voici les résultats de l'audit avant modifications :
 
